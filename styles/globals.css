@@ -1,0 +1,23 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-hero: #F0FFFD;
+}
+
+html, body, #__next { height: 100%; }
+body { @apply text-ink; }
+
+.container-narrow { @apply max-w-6xl mx-auto px-4; }
+
+.btn-primary {
+  @apply bg-primary text-white font-semibold px-5 py-3 rounded-xl shadow hover:bg-primary-dark transition;
+}
+.btn-outline {
+  @apply border border-primary text-primary font-semibold px-5 py-3 rounded-xl hover:bg-primary/10 transition;
+}
+
+/* Navbar */
+.nav-link { @apply text-ink/80 hover:text-ink font-medium; }
